@@ -11,9 +11,9 @@
 
 This is not only my largest standing project, but my single biggest financial investment, time sink, and something that has helped me develop tools i've used to progress academically, and helped me land jobs. I started my first headless machine all the way back in high school, but the iteration of my first proper homelab started in early 2023. Meaning soon, it will be 4 years old!
 <!-- Technology icons -->
-i think proper brand logos here would be sick, like Intel, AMD, rosenwill, supermicro or the mb brand, asus, tripplite, WD, samsung, seagate, i think thats most of them
+<!-- i think proper brand logos here would be sick, like Intel, AMD, rosenwill, supermicro or the mb brand, asus, tripplite, WD, samsung, seagate, i think thats most of them --> 
 
-PVE, debian, ubuntu, windows, dashy, nginx, npm, jellyfin, ollama, docker, portainer,  snapotter, arr stack, paperless nginx, n8n, nocodb, jellyfin, dashy, pterodactyl, minecraft icon, caddy, immich, i think thats it for icons i need
+<!-- PVE, debian, ubuntu, windows, dashy, nginx, npm, jellyfin, ollama, docker, portainer,  snapotter, arr stack, paperless nginx, n8n, nocodb, jellyfin, dashy, pterodactyl, minecraft icon, caddy, immich, i think thats it for icons i need -->
 
 
 ## The Story of a Nerd turned Homelabber
