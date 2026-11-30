@@ -10,7 +10,7 @@ PVE, debian, ubuntu, windows, dashy, nginx, npm, jellyfin, ollama, docker, porta
 
 ## The Story of a Nerd turned Homelabber
 #### A simple, 24/7 Minecraft server
-like most kids, when I was young I wanted to play minecraft with my friends! I had already used free services like artenos and hosting a lan server with hamachi, but I wanted a server that would be up all the time, and that wouldn't require running on my laptop 24/7. Luckily I had an old desktop that i turned into a server using Ubuntu. This existed under my desk for a while, until I realized ubuntu kinda used a lot of resources, so I switched over to just plain debian. With that, I had a multi keyboard/mouse/monitor setup on my desk, where i had two computers running since I wasn't sure how to use SSH yet. This of course changed over time, especially when I first moved to a proper remote-access based OS - Synology
+like most kids, when I was young I wanted to play minecraft with my friends! I had already used free services like Aternos and hosting a lan server with hamachi, but I wanted a server that would be up all the time, and that wouldn't require running on my laptop 24/7. Luckily I had an old desktop that i turned into a server using Ubuntu. This existed under my desk for a while, until I realized ubuntu kinda used a lot of resources, so I switched over to just plain debian. With that, I had a multi keyboard/mouse/monitor setup on my desk, where i had two computers running since I wasn't sure how to use SSH yet. This of course changed over time, especially when I first moved to a proper remote-access based OS - Synology
 
 #### Synology
 This was a great starting point. I changed from windows to an unofficial installation of Synology DSM on non-Synology hardware. That allowed me to follow guides online but most importantly accomplished two things at once:
@@ -25,53 +25,67 @@ This was great, up until I wanted to turn on transcoding. I purchased a GTX 1660
 
 #### Proxmox - Present
 
-Currently, PVE (Proxmox Virtual Environment) runs on all of my servers. This is a wonderful OS that acts as a hypervisor for virtual machines, allowing you to directly pass through hardware, and even entire busses straight from the motherboard to the containers of your choice. Proxmox also follows suit of being an open source, free for personal use project, and one I deeply support. 
+Currently, PVE (Proxmox Virtual Environment) runs on all of my servers. This is a wonderful OS that acts as a hypervisor for virtual machines, allowing you to directly pass through hardware, and even entire busses straight from the motherboard to the virtual machines of your choice. Proxmox also follows suit of being an open source, free for personal use project, and one I deeply support. 
 
 ## Hardware & Infrastructure
 
-<img align="center" width="100%" src="homelab.png"/>
+<p align="center">
+  <img width="100%" src="homelab.png" alt="My homelab hardware and server specifications"/>
+</p>
 
-###Below are my machines and how they are purpose built, down to the CPU:
+### Below are my machines and how they are purpose built, down to the CPU:
 <!-- Hardware collage -->
 #### "WHERE IT ALL STARTED"
 
-I built this to be an all purpose Server/NAS. Researching and finding the Fractal Design Define R4 for it sleek and silent design, but primarily for its HDD space, front 5" bays, and MANY 140mm fan mounts. I then filled this up to the brim with BeQuiet! 140mm 2400  rpm fans, these allow for a significant amount of airflow while being very quiet, especially with the purpose built case. Onto the hardware, I chose this board for its amount of SATA controllers, ECC memory support, intel Xeon support, and price. I needed a board that supported a lot of RAM, my server grade CPU, and the amount of HDDs i wanted to throw in here. This fit it perfectly. The Xeon E5 1650 v4 with its 12 cores and 28 threads at 4ghz was a perfect balance of high core count for a diverse set of applications, and high core speed for game server hosting. Though it didn't excel at one or the other, it sat very nicely in the middle and began as the hub for my entire homelab.
+I built this to be an all purpose Server/NAS. Researching and finding the Fractal Design Define R4 for it sleek and silent design, but primarily for its HDD space, front 5.25" bays, and MANY 140mm fan mounts. I then filled this up to the brim with BeQuiet! 140mm 2400  rpm fans, these allow for a significant amount of airflow while being very quiet, especially with the purpose built case. Onto the hardware, I chose this board for its amount of SATA controllers, ECC memory support, intel Xeon support, and price. I needed a board that supported a lot of RAM, my server grade CPU, and the amount of HDDs i wanted to throw in here. This fit it perfectly. The Xeon E5 1650 v4 with its 6 cores and 12 threads at 4ghz was a perfect balance of high core count for a diverse set of applications, and high core speed for game server hosting. Though it didn't excel at one or the other, it sat very nicely in the middle and began as the hub for my entire homelab.
 
 Why your original server became your primary storage server, how you use TrueNAS, and why you've passed through entire SATA controllers.
 
 #### "EPYC INVESTMENT"
 
-This server spent a long time in the works. I ran out of HDD slots in my old case, I needed a higher core count for more processes i wanted to run, and after months of research, I put together this beast. It sits in a case that supports  12 hot swap bays, a Romed2t-D motherboard with 7x16 PCIE slots, over 1tb worth of ram support, and of course the amazing cpu itself, its EPYC 7763 (Note: the EPYC 7J13 is a slightly higher core speed specific rendition of the 7763, I purchased this because of its enhanced core speed). Over 200gb of ram and 64 cores of processing power allows me to run 30+ game servers, run significantly more streams for jellyfin, and the full pcie lanes allow me to aggregate my GPUs into one super computer for AI usage in containers that benifit from them like Immich and SnapOtter.
+This server spent a long time in the works. I ran out of HDD slots in my old case, I needed a higher core count for more processes i wanted to run, and after months of research, I put together this beast. It sits in a case that supports  12 hot swap bays, a	ASRock Rack ROMED8-2T motherboard with 7x16 PCIE slots, over 1tb worth of ram support, and of course the amazing cpu itself, its EPYC 7763 (Note: The EPYC 7J13 is a cloud-oriented variant of the 7763, developed for Oracle Cloud Infrastructure, with a slightly higher base clock of 2.55 GHz compared to the 7763's 2.45 GHz. I specifically purchased this variant for its enhanced core speed). Over 200gb of ram and 64 cores of processing power allows me to run 30+ game servers, run significantly more streams for jellyfin, and the full pcie lanes allow me to aggregate my GPUs into one super computer for AI usage in containers that benifit from them like Immich and SnapOtter.
 
 #### "GAMESERVER MULE"
 
-This is a tiny server built specifically for its core speed. DDR5 Memory and an intel i9-12th gen allows for a clock speed of 5.2+, Games like Minecraft don't actually benefit much from core count, but rely much more heavily on core speed. This server was built to run my more ambitious public servers, to handle more players and interactions without causing a laggy experience for the end user.
+This is a tiny server built specifically for its core speed. DDR5 Memory and an intel i9-12th gen allows for a clock speed of 5.2ghz, Games like Minecraft don't actually benefit much from core count, but rely much more heavily on core speed. This server was built to run my more ambitious public servers, to handle more players and interactions without causing a laggy experience for the end user.
 
 <!-- Explain the purpose of each server -->
 
 ## Services & Applications
 
+### Mainly I use these applications across my servers:
+
+#### Portainer
+- A web dashboard for docker containers, makes managing and deploying docker containers very easy
+
+#### Tailscale
+- Secure remote access
+
+#### Pterodactyl
+- I use this for all game server hosting, one of the easiest ways to manage multiple game servers, and a wonderful community behind it
+
+#### Jellyfin
+- I host a media site with over 10k pieces of media, amounting to over 25TB of data, something I share with my friends and family
+
+#### Immich
+- A self-hostable google-photos-alike
+
+#### Dashy
+- A very easy to manage dashboard for my services, allowing me to access all the web dashboards much faster rather than memorizing the IP of each service I have.
 <!-- What you host and why -->
-
-## Challenges & Lessons Learned
-
-<!-- Two specific technical challenges -->
-Migrating away from DSM because of hardware compatibility.
-
-Learning PCI passthrough for GPUs and SATA controllers.
-
-Managing ZFS pools and balancing redundancy against capacity.
-
-Migrating Jellyfin while preserving user data.
-
-Learning to expose publicly accessible services without unnecessarily exposing your internal infrastructure.
-<!-- any of these -->
-
 
 ## Homelab Tour
 
 <!-- Narrated video --> -> dashy, proxmox, portainer, truenas, ptero ez
 
-## Future Plans
+## Future Plans & Milestones
 
-<!-- Short roadmap -->
+- [x] Build a dedicated enterprise-grade EPYC server
+- [x] Build a dedicated high-clock-speed game server
+- [x] Centralize access to self-hosted services through Dashy
+- [x] Implement hardware-accelerated media transcoding
+- [ ] Expand EPYC server memory capacity to 1TB
+- [ ] Expand storage capacity with additional high-capacity HDDs --> important, im at 98% full
+- [ ] Improve backup and disaster recovery infrastructure
+- [ ] Improve network and service monitoring
+- [ ] Continue developing and hosting tools for friends and communities ⭐
