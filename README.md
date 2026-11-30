@@ -29,20 +29,24 @@ Currently, PVE (Proxmox Virtual Environment) runs on all of my servers. This is 
 
 ## Hardware & Infrastructure
 
+<img align="center" width="100%" src="homelab.png"/>
+
+###Below are my machines and how they are purpose built, down to the CPU:
 <!-- Hardware collage -->
-WHERE IT ALL STARTED
+#### "WHERE IT ALL STARTED"
+
+I built this to be an all purpose Server/NAS. Researching and finding the Fractal Design Define R4 for it sleek and silent design, but primarily for its HDD space, front 5" bays, and MANY 140mm fan mounts. I then filled this up to the brim with BeQuiet! 140mm 2400  rpm fans, these allow for a significant amount of airflow while being very quiet, especially with the purpose built case. Onto the hardware, I chose this board for its amount of SATA controllers, ECC memory support, intel Xeon support, and price. I needed a board that supported a lot of RAM, my server grade CPU, and the amount of HDDs i wanted to throw in here. This fit it perfectly. The Xeon E5 1650 v4 with its 12 cores and 28 threads at 4ghz was a perfect balance of high core count for a diverse set of applications, and high core speed for game server hosting. Though it didn't excel at one or the other, it sat very nicely in the middle and began as the hub for my entire homelab.
 
 Why your original server became your primary storage server, how you use TrueNAS, and why you've passed through entire SATA controllers.
 
-EPYC INVESTMENT
+#### "EPYC INVESTMENT"
 
-Why you invested in enterprise hardware, what having 128 threads and hundreds of gigabytes of memory enables you to do, and your GPU-accelerated workloads.
+This server spent a long time in the works. I ran out of HDD slots in my old case, I needed a higher core count for more processes i wanted to run, and after months of research, I put together this beast. It sits in a case that supports  12 hot swap bays, a Romed2t-D motherboard with 7x16 PCIE slots, over 1tb worth of ram support, and of course the amazing cpu itself, its EPYC 7763 (Note: the EPYC 7J13 is a slightly higher core speed specific rendition of the 7763, I purchased this because of its enhanced core speed). Over 200gb of ram and 64 cores of processing power allows me to run 30+ game servers, run significantly more streams for jellyfin, and the full pcie lanes allow me to aggregate my GPUs into one super computer for AI usage in containers that benifit from them like Immich and SnapOtter.
 
-GAMESERVER MULE
+#### "GAMESERVER MULE"
 
-Why a high-clock-speed consumer CPU is useful for game hosting despite already owning a considerably larger enterprise server.
+This is a tiny server built specifically for its core speed. DDR5 Memory and an intel i9-12th gen allows for a clock speed of 5.2+, Games like Minecraft don't actually benefit much from core count, but rely much more heavily on core speed. This server was built to run my more ambitious public servers, to handle more players and interactions without causing a laggy experience for the end user.
 
-You've practically written this section through our conversations about your hardware already.
 <!-- Explain the purpose of each server -->
 
 ## Services & Applications
