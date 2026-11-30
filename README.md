@@ -6,7 +6,6 @@ i think proper brand logos here would be sick, like Intel, AMD, rosenwill, super
 
 PVE, debian, ubuntu, windows, dashy, nginx, npm, jellyfin, ollama, docker, portainer,  snapotter, arr stack, paperless nginx, n8n, nocodb, jellyfin, dashy, pterodactyl, minecraft icon, caddy, immich, i think thats it for icons i need
 
-## Project Overview
 
 ## The Story of a Nerd turned Homelabber
 #### A simple, 24/7 Minecraft server
