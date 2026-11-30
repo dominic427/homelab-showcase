@@ -67,7 +67,7 @@ This server spent a long time in the works. I ran out of HDD slots in my old cas
   <img width="40%" src="nocooler.png" alt="AMD EPYC processor installed in the ROMED8-2T motherboard"/>
   <img width="40%" src="cooler.png" alt="EPYC server assembled with cooling and GPU"/>
   <br>
-  <sub><i>Building my EPYC server, before and after installing its cooling solution.</i></sub>
+  <sub><i>Building my EPYC server, before and after installing its cooling solution & various internals.</i></sub>
 </p>
 
 #### "GAMESERVER MULE"
