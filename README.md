@@ -103,10 +103,12 @@ This is a tiny server built specifically for its core speed. DDR5 Memory and an 
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=OVUK7EnbaFg">
-    <img width="75%" src="https://ytcards.demolab.com/?id=OVUK7EnbaFg" alt="Watch Project Demonstration"/>
+    <img width="75%" src="https://img.youtube.com/vi/OVUK7EnbaFg/maxresdefault.jpg" alt="Watch Project Demonstration"/>
   </a>
   <br>
-  <sub>Click above to watch the narrated demonstration on YouTube.</sub>
+  <a href="https://www.youtube.com/watch?v=VIDEO_ID">
+    <strong>▶ Watch the Project Demonstration</strong>
+  </a>
 </p>
 
 ## Future Plans & Milestones
