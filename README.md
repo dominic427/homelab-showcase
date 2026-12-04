@@ -109,6 +109,8 @@ This is a tiny server built specifically for its core speed. DDR5 Memory and an 
   <a href="https://www.youtube.com/watch?v=OVUK7EnbaFg"  target="_blank">
     <strong>Watch me talk about my server!</strong>
   </a>
+  <br>
+  <sub>Ctrl + Click to open in a new tab.</sub>
 </p>
 
 ## Future Plans & Milestones
