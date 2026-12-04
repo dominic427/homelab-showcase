@@ -1,10 +1,10 @@
-# My Personal Homelab - Self-Hosted Infrastructure
+﻿# My Personal Homelab - Self-Hosted Infrastructure
 
 <p align="center">
-  <img width="90%" src="horizonatalemptyrack.png" alt="My empty server rack"/>
+  <img width="90%" src="assets/horizonatalemptyrack.png" alt="My empty server rack"/>
   <br>
-  <img width="44.5%" src="rack1.png" alt="Populated homelab rack"/>
-  <img width="44.5%" src="rack2.png" alt="Homelab networking and servers"/>
+  <img width="44.5%" src="assets/rack1.png" alt="Populated homelab rack"/>
+  <img width="44.5%" src="assets/rack2.png" alt="Homelab networking and servers"/>
   <br>
   <sub><i>From an empty rack to my own little data center.</i></sub>
 </p>
@@ -32,7 +32,7 @@ Though after a while, I moved to hosting a media server as well through the open
 This was great, up until I wanted to turn on transcoding. I purchased a GTX 1660 Super, put it into the computer, and realized this version of Synology was unable to recognize the GPU. This was due to the fact the specific DSM i chose was of a machine that did not have the ability to have a GPU. Eventually, this required me to move on to a considerably more flexible, and more complicated, platform: Proxmox VE.
 
 <p align="center">
-  <img width="65%" src="old.png" alt="My original dual-computer desk setup"/>
+  <img width="65%" src="assets/old.png" alt="My original dual-computer desk setup"/>
   <br>
   <sub><i>My original setup, back before I learned the wonders of SSH.</i></sub>
 </p>
@@ -44,7 +44,7 @@ Currently, PVE (Proxmox Virtual Environment) runs on all of my servers. This is 
 ## Hardware & Infrastructure
 
 <p align="center">
-  <img width="100%" src="homelab.png" alt="My homelab hardware and server specifications"/>
+  <img width="100%" src="assets/homelab.png" alt="My homelab hardware and server specifications"/>
 </p>
 
 ### Below are my machines and how they are purpose built, down to the CPU:
@@ -54,7 +54,7 @@ Currently, PVE (Proxmox Virtual Environment) runs on all of my servers. This is 
 I built this to be an all purpose Server/NAS. Researching and finding the Fractal Design Define R4 for its sleek and silent design, but primarily for its HDD space, front 5.25" bays, and MANY 140mm fan mounts. I then filled this up to the brim with BeQuiet! 140mm 2400  rpm fans, these allow for a significant amount of airflow while being very quiet, especially with the purpose built case. Onto the hardware, I chose this board for its amount of SATA controllers, ECC memory support, intel Xeon support, and price. I needed a board that supported a lot of RAM, my server grade CPU, and the amount of HDDs i wanted to throw in here. This fit it perfectly. The Xeon E5 1650 v4 with its 6 cores and 12 threads at 4ghz was a perfect balance of high core count for a diverse set of applications, and high core speed for game server hosting. Though it didn't excel at one or the other, it sat very nicely in the middle and began as the hub for my entire homelab.
 
 <p align="center">
-  <img width="45%" src="ognas.png" alt="Original Xeon-based server"/>
+  <img width="45%" src="assets/ognas.png" alt="Original Xeon-based server"/>
   <br>
   <sub><i>The internals of my first purpose-built server and NAS.</i></sub>
 </p>
@@ -64,8 +64,8 @@ I built this to be an all purpose Server/NAS. Researching and finding the Fracta
 This server spent a long time in the works. I ran out of HDD slots in my old case, I needed a higher core count for more processes i wanted to run, and after months of research, I put together this beast. It sits in a case that supports  12 hot swap bays, an	ASRock Rack ROMED8-2T motherboard with 7x16 PCIe slots, over 1tb worth of RAM support, and of course the amazing CPU itself, its EPYC 7763 (Note: The EPYC 7J13 is a cloud-oriented variant of the 7763, developed for Oracle Cloud Infrastructure, with a slightly higher base clock of 2.55 GHz compared to the 7763's 2.45 GHz. I specifically purchased this variant for its enhanced core speed). Over 200gb of RAM and 64 cores of processing power allows me to run 30+ game servers, run significantly more streams for Jellyfin, and the full PCIe lanes allow me to aggregate my GPUs into one super computer for AI usage in containers that benefit from them like Immich and SnapOtter.
 
 <p align="center">
-  <img width="40%" src="nocooler.png" alt="AMD EPYC processor installed in the ROMED8-2T motherboard"/>
-  <img width="40%" src="cooler.png" alt="EPYC server assembled with cooling and GPU"/>
+  <img width="40%" src="assets/nocooler.png" alt="AMD EPYC processor installed in the ROMED8-2T motherboard"/>
+  <img width="40%" src="assets/cooler.png" alt="EPYC server assembled with cooling and GPU"/>
   <br>
   <sub><i>Building my EPYC server, before and after installing its cooling solution & various internals.</i></sub>
 </p>
@@ -123,4 +123,5 @@ This is a tiny server built specifically for its core speed. DDR5 Memory and an 
 - [ ] Expand storage capacity with additional high-capacity HDDs (**important,I'mat 98% full**)
 - [ ] Improve backup and disaster recovery infrastructure
 - [ ] Improve network and service monitoring
-- [ ] Continue developing and hosting tools for friends and communities ⭐
+- [ ] Continue developing and hosting tools for friends and communities â­
+
