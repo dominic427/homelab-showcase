@@ -102,11 +102,11 @@ This is a tiny server built specifically for its core speed. DDR5 Memory and an 
 ## Homelab Tour
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=OVUK7EnbaFg">
+  <a href="https://www.youtube.com/watch?v=OVUK7EnbaFg" target="_blank" >
     <img width="75%" src="https://img.youtube.com/vi/OVUK7EnbaFg/maxresdefault.jpg" alt="Watch Project Demonstration"/>
   </a>
   <br>
-  <a href="https://www.youtube.com/watch?v=OVUK7EnbaFg">
+  <a href="https://www.youtube.com/watch?v=OVUK7EnbaFg"  target="_blank">
     <strong>Watch me talk about my server!</strong>
   </a>
 </p>
